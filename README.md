@@ -2,7 +2,8 @@
 
 Week 3 Data Visualization and Dashboard Design project built on the cleaned **Hotel Booking Demand** dataset (`87,221` unique bookings, `35` columns), featuring side-by-side visual comparisons, statistical checks, and a single-screen executive dashboard blueprint in Python.
 
-[w3_dashboard_blueprint.png]
+<img width="3200" height="2000" alt="w3_dashboard_blueprint" src="https://github.com/user-attachments/assets/7f89f820-219f-4028-9031-eea4a1776cc4" />
+
 
 ## Headline KPIs
 - **Total Unique Bookings:** 87,221
